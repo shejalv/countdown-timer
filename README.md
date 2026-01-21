@@ -1,6 +1,7 @@
 # Countdown Timer
 
-![Uploading Screenshot 2026-01-21 at 6.43.41 PM.png…]()
+<img width="1728" height="986" alt="Screenshot 2026-01-21 at 6 43 41 PM" src="https://github.com/user-attachments/assets/a5104908-cf2f-4436-850a-a8ae41b52107" />
+
 
 
 A simple and interactive web-based countdown timer built using HTML, CSS, and JavaScript. This project allows users to set a target date and time and watch the remaining time update in real-time.
