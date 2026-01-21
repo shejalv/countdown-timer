@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful countdown timer to track important events and deadlines">
+    <title>Countdown Timer | Track Your Important Moments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+    <div class="floating-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">⏱️</span>
+                <h1>Countdown Timer</h1>
+            </div>
+            <p class="tagline">Track every moment that matters</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Input Section -->
+            <section class="input-section glass-card">
+                <h2 class="section-title">
+                    <span class="title-icon">📅</span>
+                    Create New Countdown
+                </h2>
+
+                <form id="countdown-form" class="countdown-form">
+                    <div class="input-group">
+                        <label for="event-name" class="input-label">Event Name</label>
+                        <input type="text" id="event-name" class="input-field"
+                            placeholder="Enter event name (e.g., Birthday, New Year)" required>
+                    </div>
+
+                    <div class="datetime-inputs">
+                        <div class="input-group">
+                            <label for="target-date" class="input-label">Target Date</label>
+                            <input type="date" id="target-date" class="input-field" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="target-time" class="input-label">Target Time</label>
+                            <input type="time" id="target-time" class="input-field" value="00:00" required>
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="submit" id="add-btn" class="btn btn-primary">
+                            <span class="btn-icon">➕</span>
+                            Add Countdown
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Saved Countdowns List -->
+            <section class="countdowns-list-section glass-card" id="countdowns-list-section">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="title-icon">📋</span>
+                        Your Countdowns
+                        <span class="countdown-count" id="countdown-count">0</span>
+                    </h2>
+                    <button id="clear-all-btn" class="btn btn-danger-sm" title="Clear All">
+                        🗑️ Clear All
+                    </button>
+                </div>
+
+                <div class="countdowns-list" id="countdowns-list">
+                    <div class="empty-state" id="empty-state">
+                        <span class="empty-icon">📭</span>
+                        <p>No countdowns yet. Create your first one above!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Active Timer Display Section -->
+            <section class="timer-section glass-card" id="timer-section">
+                <button class="back-btn" id="back-btn">
+                    <span>←</span> Back to List
+                </button>
+
+                <div class="event-display" id="event-display">
+                    <h2 class="event-title" id="event-title">Your Countdown</h2>
+                    <p class="target-datetime" id="target-datetime"></p>
+                </div>
+
+                <div class="timer-display" id="timer-display">
+                    <div class="time-block">
+                        <div class="time-value-wrapper">
+                            <span class="time-value" id="days">00</span>
+                        </div>
+                        <span class="time-label">Days</span>
+                    </div>
+                    <div class="time-separator">:</div>
+                    <div class="time-block">
+                        <div class="time-value-wrapper">
+                            <span class="time-value" id="hours">00</span>
+                        </div>
+                        <span class="time-label">Hours</span>
+                    </div>
+                    <div class="time-separator">:</div>
+                    <div class="time-block">
+                        <div class="time-value-wrapper">
+                            <span class="time-value" id="minutes">00</span>
+                        </div>
+                        <span class="time-label">Minutes</span>
+                    </div>
+                    <div class="time-separator">:</div>
+                    <div class="time-block">
+                        <div class="time-value-wrapper">
+                            <span class="time-value" id="seconds">00</span>
+                        </div>
+                        <span class="time-label">Seconds</span>
+                    </div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <p class="progress-text" id="progress-text">Counting down...</p>
+                </div>
+
+                <div class="timer-actions">
+                    <button id="delete-current-btn" class="btn btn-danger">
+                        <span class="btn-icon">🗑️</span>
+                        Delete This Countdown
+                    </button>
+                </div>
+
+                <!-- Countdown Complete Message -->
+                <div class="complete-message" id="complete-message">
+                    <div class="complete-icon">🎉</div>
+                    <h2 class="complete-title">Time's Up!</h2>
+                    <p class="complete-text">Your countdown has finished!</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Made with ❤️ | Countdown Timer</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
